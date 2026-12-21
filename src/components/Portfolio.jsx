@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 
 import portfolio1 from '../assets/portfolio-1.jpg'
@@ -31,13 +30,15 @@ function Portfolio() {
     ? projects
     : projects.filter(project => project.category === category)
 
+  // console.log(filteredProjects)
+
   return (
     <section className="section" id="portfolio">
 
       <div className="section-title">
         <h2>PORTFOLIO</h2>
         <p>
-          Magnam dolores commodi suscipit eius consequatur ex aliquid fuga eum quidem
+          Some of the projects we have worked on
         </p>
       </div>
 
@@ -65,7 +66,7 @@ function Portfolio() {
             <div className="portfolio-overlay">
               <h3>{project.category}</h3>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                A project made by our team.
               </p>
             </div>
 

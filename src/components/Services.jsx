@@ -1,11 +1,22 @@
-
 import servicesImage from '../assets/services.jpg'
 
 const services = [
-  'Est labore ad',
-  'Harum esse qui',
-  'Aut occaecati',
-  'Beatae veritatis'
+  {
+    title: 'Website Design',
+    text: 'We design clean pages which match the style of your business.'
+  },
+  {
+    title: 'Website Making',
+    text: 'We build fast websites with React that work on every screen.'
+  },
+  {
+    title: 'Logo and Branding',
+    text: 'We make logos and pick colors that people can remember.'
+  },
+  {
+    title: 'Help and Updates',
+    text: 'We fix problems and update your website when you need it.'
+  }
 ]
 
 function Services() {
@@ -15,7 +26,7 @@ function Services() {
       <div className="section-title">
         <h2>SERVICES</h2>
         <p>
-          Magnam dolores commodi suscipit eius consequatur ex aliquid fuga eum quidem
+          Things we can do for your business
         </p>
       </div>
 
@@ -29,12 +40,9 @@ function Services() {
               <div className="service-icon">▣</div>
 
               <div>
-                <h3>{service}</h3>
+                <h3>{service.title}</h3>
 
-                <p>
-                  Consequuntur sunt aut quasi enim aliquam quae harum
-                  pariatur laboris nisi ut aliquip
-                </p>
+                <p>{service.text}</p>
               </div>
 
             </div>

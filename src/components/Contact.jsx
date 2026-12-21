@@ -1,7 +1,6 @@
-
 function Contact() {
 
-  function handleSubmit(event) {
+  function sendMesage(event) {
     event.preventDefault()
     alert('Your message has been sent!')
   }
@@ -12,7 +11,7 @@ function Contact() {
       <div className="section-title">
         <h2>CONTACT</h2>
         <p>
-          Magnam dolores commodi suscipit eius consequatur ex aliquid fuga eum quidem
+          Send us a message and we will reply soon
         </p>
       </div>
 
@@ -24,7 +23,7 @@ function Contact() {
             <span>⌖</span>
             <div>
               <h3>Location:</h3>
-              <p>A108 Adam Street, New York, NY 535022</p>
+              <p>Sector 18, Noida, Uttar Pradesh</p>
             </div>
           </div>
 
@@ -32,21 +31,21 @@ function Contact() {
             <span>✉</span>
             <div>
               <h3>Email:</h3>
-              <p>info@example.com</p>
+              <p>nightstudio@example.com</p>
             </div>
           </div>
 
           <div className="contact-item">
             <span>◷</span>
             <div>
-              <h3>Lorem Ipsum</h3>
-              <p>Voluptatum deleniti atque corrupti t</p>
+              <h3>Open Hours:</h3>
+              <p>All days, 11 am to 8 pm</p>
             </div>
           </div>
 
         </div>
 
-        <form className="contact-form" onSubmit={handleSubmit}>
+        <form className="contact-form" onSubmit={sendMesage}>
 
           <div className="form-row">
 

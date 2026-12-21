@@ -1,39 +1,38 @@
-
 import { useState } from 'react'
 
 import whyUsImage from '../assets/why-us.jpg'
 
 const features = [
   {
-    title: 'Modi sit es',
-    text: 'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dignissimos.'
+    title: 'Simple Design',
+    text: 'Our pages are clean so visitors find things quickly.'
   },
   {
-    title: 'Undepraetendum sed',
-    text: 'Lorem ipsum dolor sit amet consectetur.'
+    title: 'Works on Mobile',
+    text: 'Every website is checked on phone, tablet and laptop.'
   },
   {
-    title: 'Pariatur explicabo vel',
-    text: 'Lorem ipsum dolor sit amet consectetur.'
+    title: 'On Time Work',
+    text: 'We share a plan first and follow the dates.'
   },
   {
-    title: 'Norstrum qui quasi',
-    text: 'Lorem ipsum dolor sit amet consectetur dolor sit amet consectetur.'
+    title: 'Friendly Support',
+    text: 'You can message us anytime if something is not working.'
   }
 ]
 
 const questions = [
   {
-    question: 'Non consectetur nam at lectus urna duis?',
-    answer: 'Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.'
+    question: 'How much time does a website take?',
+    answer: 'A small website takes around two weeks. Bigger websites can take one month or more.'
   },
   {
-    question: 'Feugiat scelerisque varius morbi enim nunc?',
-    answer: 'Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium.'
+    question: 'Can I change the content later?',
+    answer: 'Yes, you can send us the new text or photos and we will update it for you.'
   },
   {
-    question: 'Dolor sit amet consectetur adipiscing elit?',
-    answer: 'Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit.'
+    question: 'Will my website work on phone?',
+    answer: 'Yes, we check every page on small and big screens before we make it live.'
   }
 ]
 
@@ -74,13 +73,12 @@ function Features() {
             <div className="why-content">
 
               <h3>
-                Eum ipsam laborum deleniti velit pariatur architecto aut nihil
+                Why should you work with our studio?
               </h3>
 
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                Duis aute irure dolor in reprehenderit.
+                Many people ask us the same things before starting.
+                So here are the answers of some common questions.
               </p>
 
               <div className="faq-list">

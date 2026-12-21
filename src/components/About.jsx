@@ -1,4 +1,3 @@
-
 import aboutImage from '../assets/about.jpg'
 
 function About() {
@@ -7,7 +6,7 @@ function About() {
 
       <div className="section-title">
         <h2>ABOUT US</h2>
-        <p>Magnam dolores commodi suscipit eius consequatur</p>
+        <p>Know more about our studio and how we work</p>
       </div>
 
       <div className="about-container">
@@ -23,36 +22,24 @@ function About() {
         <div className="about-content">
 
           <h3>
-            Voluptatem dignissimos provident quasi corporis
+            We make websites that are simple and easy to use
           </h3>
 
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Night Studio is a small team of designers and developers.
+            We help shops and cafes to get thier first website.
           </p>
 
           <ul>
-            <li>
-              Ullamco laboris nisi ut aliquip ex ea commodo consequat
-            </li>
-
-            <li>
-              Duis aute irure dolor in reprehenderit in voluptate velit
-            </li>
-
-            <li>
-              Ullamco laboris nisi ut aliquip ex ea commodo consequat.
-              Duis aute irure dolor in reprehenderit in voluptate
-              trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.
-            </li>
+            <li>First we ask what your shop or cafe needs</li>
+            <li>We design pages that look good on phone and laptop</li>
+            <li>We help you even after the website is live</li>
           </ul>
 
           <p>
-            Ullamco laboris nisi ut aliquip ex ea commodo consequat.
-            Duis aute irure dolor in reprehenderit in voluptate velit
-            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-            occaecat cupidatat non proident, sunt in culpa qui officia
-            deserunt mollit anim id est laborum.
+            We started with one small project for a friend and now we work
+            with many local businesses. We keep the design clean and we
+            always try to finish the work on time.
           </p>
 
         </div>

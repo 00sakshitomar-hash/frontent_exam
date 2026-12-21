@@ -1,16 +1,15 @@
-
 import heroLogo from '../assets/hero-logo.png'
 
 function Hero() {
   return (
     <section className="hero" id="home">
 
-      <img src={heroLogo} alt="Knight Studios logo" />
+      <img src={heroLogo} alt="Night Studio logo" />
 
-      <h1>Welcome To Knight Studios</h1>
+      <h1>Welcome To Night Studio</h1>
 
       <p>
-        WE ARE TEAM OF TALENTED DESIGNERS MAKING WEBSITES WITH BOOTSTRAP
+        We design and build simple websites for small businesses
       </p>
 
       <a href="#about" className="hero-button">

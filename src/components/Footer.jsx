@@ -1,25 +1,22 @@
-
-import logo from '../assets/logo.png'
-
+import logo from '../assets/hero-logo.png'
 
 function Footer() {
   return (
     <footer className="footer">
 
-      <img src={logo} alt="Night logo" />
+      <img src={logo} alt="Night Studio logo" />
 
-      <h2>Night</h2>
+      <h2>Night Studio</h2>
 
       <p>
-        Et aut eum quis fuga eos sunt ipsa nihil.
-        Labore corporis magni eligendi fuga maxime saepe commodi placeat.
+        We make simple websites for small businesses.
       </p>
 
       <form
         className="subscribe-form"
         onSubmit={(event) => event.preventDefault()}
       >
-        <input type="email" required />
+        <input type="email" placeholder="Your Email" required />
 
         <button type="submit">
           Subscribe
@@ -38,11 +35,7 @@ function Footer() {
 
       <div className="copyright">
 
-        © Copyright <strong>Knight</strong>. All Rights Reserved
-
-        <br />
-
-        Designed by <span>BootstrapMade</span>
+        © Copyright <strong>Night Studio</strong>. All Rights Reserved
 
       </div>
 

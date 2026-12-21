@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap');
 
 * {
@@ -9,7 +8,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 65px;
+  scroll-padding-top: 70px;
 }
 
 body {
@@ -43,7 +42,7 @@ textarea {
 /* NAVBAR */
 
 .navbar {
-  height: 55px;
+  height: 70px;
   background: white;
   position: sticky;
   top: 0;
@@ -62,8 +61,8 @@ textarea {
 }
 
 .logo img {
-  width: 26px;
-  height: 26px;
+  width: 40px;
+  height: 40px;
   object-fit: contain;
 }
 
@@ -75,7 +74,7 @@ textarea {
 
 .nav-links a,
 .dropdown button {
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 600;
   text-transform: uppercase;
   color: #333;
@@ -85,12 +84,12 @@ textarea {
 }
 
 .nav-links a:first-child {
-  color: #5cb85c;
+  color: teal;
 }
 
 .nav-links a:hover,
 .dropdown button:hover {
-  color: #5cb85c;
+  color: teal;
 }
 
 .menu-button {
@@ -127,7 +126,7 @@ textarea {
 /* HERO */
 
 .hero {
-  min-height: 270px;
+  min-height: 90vh;
   background:
     url('./assets/hero-bg.png') center center / cover no-repeat,
     #111;
@@ -141,41 +140,41 @@ textarea {
 }
 
 .hero img {
-  width: 65px;
-  height: 65px;
+  width: 130px;
+  height: 130px;
   object-fit: contain;
-  margin-bottom: 7px;
+  margin-bottom: 20px;
 }
 
 .hero h1 {
   font-family: 'Raleway', sans-serif;
-  font-size: 30px;
+  font-size: 48px;
   font-weight: 600;
   margin-bottom: 12px;
 }
 
 .hero p {
-  font-size: 10px;
-  margin-bottom: 23px;
+  font-size: 18px;
+  margin-bottom: 30px;
   color: #ddd;
 }
 
 .hero-button {
-  background: #5cb85c;
+  background: teal;
   color: white;
-  padding: 10px 20px;
+  padding: 14px 30px;
   border-radius: 3px;
-  font-size: 10px;
+  font-size: 15px;
 }
 
 .hero-button:hover {
-  background: #449d44;
+  background: darkslategray;
 }
 
 /* COMMON SECTION */
 
 .section {
-  padding: 35px 0;
+  padding: 60px 0;
 }
 
 .section-title {
@@ -185,14 +184,14 @@ textarea {
 
 .section-title h2 {
   font-family: 'Raleway', sans-serif;
-  font-size: 25px;
+  font-size: 32px;
   font-weight: 700;
   color: #222;
   margin-bottom: 10px;
 }
 
 .section-title p {
-  font-size: 12px;
+  font-size: 15px;
   color: #999;
 }
 
@@ -218,14 +217,14 @@ textarea {
 
 .about-content h3 {
   font-family: 'Raleway', sans-serif;
-  font-size: 19px;
+  font-size: 24px;
   margin-bottom: 12px;
   color: #333;
 }
 
 .about-content p,
 .about-content li {
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.7;
   margin-bottom: 12px;
 }
@@ -259,19 +258,19 @@ textarea {
 }
 
 .service-icon {
-  color: #a33d32;
+  color: teal;
   font-size: 23px;
 }
 
 .service-item h3 {
   font-family: 'Raleway', sans-serif;
-  font-size: 16px;
+  font-size: 18px;
   color: #333;
   margin-bottom: 6px;
 }
 
 .service-item p {
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.6;
   color: #777;
 }
@@ -302,19 +301,19 @@ textarea {
 }
 
 .feature-item > span {
-  color: #5cb85c;
+  color: teal;
   font-size: 22px;
 }
 
 .feature-item h3 {
   font-family: 'Raleway', sans-serif;
-  font-size: 16px;
+  font-size: 18px;
   margin-bottom: 8px;
 }
 
 .feature-item p {
   color: #777;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.6;
 }
 
@@ -339,7 +338,7 @@ textarea {
 }
 
 .why-content > p {
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.7;
   color: #777;
   margin-bottom: 20px;
@@ -355,7 +354,7 @@ textarea {
   background: white;
   border: none;
   text-align: left;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 600;
   cursor: pointer;
   display: flex;
@@ -364,18 +363,18 @@ textarea {
 }
 
 .faq-item button > span:first-child {
-  color: #5cb85c;
+  color: teal;
 }
 
 .faq-arrow {
   margin-left: auto;
-  color: #5cb85c;
+  color: teal;
   font-size: 18px;
 }
 
 .faq-item > p {
   padding: 0 0 15px 32px;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.7;
   color: #777;
 }
@@ -393,14 +392,14 @@ textarea {
   background: none;
   border: none;
   cursor: pointer;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 600;
   color: #444;
 }
 
 .portfolio-filters button:hover,
 .portfolio-filters .active-filter {
-  color: #5cb85c;
+  color: teal;
 }
 
 .portfolio-container {
@@ -450,7 +449,7 @@ textarea {
 }
 
 .portfolio-overlay p {
-  font-size: 11px;
+  font-size: 14px;
 }
 
 /* TESTIMONIALS */
@@ -511,19 +510,19 @@ textarea {
 
 .team-card h3 {
   font-family: 'Raleway', sans-serif;
-  font-size: 17px;
+  font-size: 20px;
   color: #333;
   margin-top: 10px;
   margin-bottom: 4px;
 }
 
 .team-card span {
-  color: #5cb85c;
-  font-size: 11px;
+  color: teal;
+  font-size: 14px;
 }
 
 .team-card p {
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.7;
   color: #777;
   margin-top: 10px;
@@ -564,21 +563,21 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #e9f6e7;
-  color: #5cb85c;
+  background: lightcyan;
+  color: teal;
   border-radius: 50%;
   font-size: 15px;
 }
 
 .contact-item h3 {
   font-family: 'Raleway', sans-serif;
-  font-size: 16px;
+  font-size: 18px;
   margin-bottom: 5px;
   color: #333;
 }
 
 .contact-item p {
-  font-size: 11px;
+  font-size: 14px;
   color: #777;
 }
 
@@ -600,35 +599,34 @@ textarea {
   padding: 10px;
   border: 1px solid #ddd;
   outline: none;
-  font-size: 12px;
+  font-size: 15px;
   resize: vertical;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #5cb85c;
+  border-color: teal;
 }
 
 .contact-form button {
   align-self: center;
-  background: #5cb85c;
+  background: teal;
   border: none;
   color: white;
   padding: 10px 20px;
-  font-size: 11px;
+  font-size: 14px;
   cursor: pointer;
   border-radius: 3px;
 }
 
 .contact-form button:hover {
-  background: #449d44;
+  background: darkslategray;
 }
 
 /* FOOTER */
 
 .footer {
-  min-height: 210px;
-  padding: 20px 15px 12px;
+  padding: 60px 15px 30px;
   text-align: center;
   color: white;
   background:
@@ -637,30 +635,30 @@ textarea {
 }
 
 .footer > img {
-  width: 42px;
-  height: 42px;
+  width: 80px;
+  height: 80px;
   object-fit: contain;
   margin: auto;
 }
 
 .footer h2 {
   font-family: 'Raleway', sans-serif;
-  font-size: 20px;
-  margin: 5px 0 10px;
+  font-size: 28px;
+  margin: 15px 0;
 }
 
 .footer > p {
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.5;
-  margin-bottom: 12px;
+  margin-bottom: 25px;
   color: #ddd;
 }
 
 .subscribe-form {
-  width: 280px;
+  width: 450px;
   max-width: 90%;
-  height: 30px;
-  margin: 0 auto 13px;
+  height: 45px;
+  margin: 0 auto 25px;
   display: flex;
   background: white;
   border-radius: 20px;
@@ -676,52 +674,42 @@ textarea {
 }
 
 .subscribe-form button {
-  background: #5cb85c;
+  background: teal;
   color: white;
   border: none;
   border-radius: 20px;
   padding: 0 17px;
   cursor: pointer;
-  font-size: 10px;
+  font-size: 14px;
 }
 
 .social-links {
   display: flex;
   justify-content: center;
   gap: 8px;
-  margin-bottom: 17px;
+  margin-bottom: 30px;
 }
 
 .social-links a {
-  width: 27px;
-  height: 27px;
+  width: 38px;
+  height: 38px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #5cb85c;
+  background: teal;
   color: white;
   border-radius: 50%;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .copyright {
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.8;
   color: #ddd;
 }
 
 .copyright span {
-  color: #5cb85c;
-}
-
-.back-to-top {
-  position: fixed;
-  right: 15px;
-  bottom: 15px;
-  background: #5cb85c;
-  color: white;
-  padding: 7px 11px;
-  z-index: 100;
+  color: teal;
 }
 
 /* TABLET */
@@ -734,7 +722,7 @@ textarea {
 
   .nav-links a,
   .dropdown button {
-    font-size: 9px;
+    font-size: 12px;
   }
 
   .team-card img {
@@ -749,7 +737,7 @@ textarea {
 
   .navbar {
     height: auto;
-    min-height: 55px;
+    min-height: 70px;
   }
 
   .nav-container {
@@ -778,16 +766,12 @@ textarea {
     box-shadow: none;
   }
 
-  .hero {
-    min-height: 270px;
-  }
-
   .hero h1 {
-    font-size: 24px;
+    font-size: 32px;
   }
 
   .hero p {
-    font-size: 9px;
+    font-size: 15px;
   }
 
   .about-container,
@@ -842,11 +826,7 @@ textarea {
   }
 
   .section-title h2 {
-    font-size: 22px;
-  }
-
-  .footer {
-    min-height: 210px;
+    font-size: 26px;
   }
 
 }

@@ -1,4 +1,3 @@
-
 import client1 from '../assets/client-1.png'
 import client2 from '../assets/client-2.png'
 import client3 from '../assets/client-3.png'
@@ -40,7 +39,7 @@ function Testimonials() {
         <div className="section-title">
           <h2>TESTIMONIALS</h2>
           <p>
-            Magnam dolores commodi suscipit eius consequatur
+            People who worked with us
           </p>
         </div>
 
